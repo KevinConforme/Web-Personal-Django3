@@ -1,4 +1,4 @@
-* {
+* { 
   box-sizing: border-box;
 }
 
@@ -14,6 +14,7 @@ body {
   background-color: #f4f7fa;
   color: #1e293b;
   position: relative;
+  user-select: none;
 }
 
 /* Título centrado arriba */
@@ -201,4 +202,13 @@ a:hover {
     flex-direction: row;
     justify-content: space-around;
   }
+}
+.positivo{
+    color: #16a34a;
+    font-weight: bold;
+}
+
+.negativo{
+    color: #dc2626;
+    font-weight: bold;
 }
