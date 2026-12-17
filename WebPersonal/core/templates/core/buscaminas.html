@@ -29,14 +29,16 @@
 	<button id="reiniciar" >Reiniciar </button>
 </div>
 <div class="conteiner">
-	<div class="tablero" id="tablero">
-	
+	<div class="tablero" id="tablero">																																																																																														
 	</div>
 </div>
 <div class="marcador" id="marcador">
 	<span>🚩 Banderas: <strong id="contador-banderas">10</strong></span>
-	<span>⏳ Tiempo:  <strong id="time">00:00</strong></span>	
-	<span>Mejor Tiempo: <strong id="mejor-time">00:00</strong></span>
+ 	<span>⏳ Tiempo: <strong id="time">00:00</strong></span>
+	 <span>Tiempo Actual: <strong id="time-actual">00:00</strong></span>
+ 	<span>Mejor Tiempo: <strong id="mejor-time">00:00</strong></span>
+ 	<span id="estadistica-ganadas">Ganadas: <strong id="ganadas">0</strong></span>
+ 	<span id="estadistica-perdidas">Perdidas: <strong id="perdidas">0</strong></span>
 </div>
 <footer>
 	<p>Este juego fue creado por: Kevin Conforme si quieres volver a escoger un juego pulsa <a href="{% url 'juego' %}">Regresar</a></p>
