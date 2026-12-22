@@ -82,6 +82,17 @@ function actualizarInterfazJugador() {
         panelX.classList.remove('activo');
     }
 }
+function validarNombre(){
+	const nombreX = inputX.value.trim();
+	const nombreO = inputO.value.trim();
+	if(juego.modoActual === 'player'){
+		return nombreX !== '' && nombreO !== '';
+	}
+	if(juego.fichaHumano === 'X'){
+		return nombreX !== '';
+	}
+	return nombreO !== '';
+}
 function actualizarTurno() {
 	if(juego.FindeJuego)return;
     if (juego.turnoX) {
@@ -187,6 +198,10 @@ function jugarIa(celda){
 }
 celdas.forEach(celda =>{
     celda.addEventListener('click',()=>{
+	if(!validarNombre()){
+		alert("!Debes completar los campos de ingresar nombres para inciar el juego¡");
+		return;
+	}
         switch (juego.modoActual){
 			case 'player':
 				jugarPvP(celda);
@@ -205,7 +220,7 @@ function iniciarJuego(){
 		juego.turnoX = juego.fichaInicialPvP === 'X';
 	}else if(juego.modoActual !== 'player'){
 		juego.turnoX = true;
-		if(juego.fichaHumano === 'O'){
+		if(juego.fichaHumano === 'O' && validarNombre()){
 			SeleccionIA();
 			juego.turnoX = false;
 		}
