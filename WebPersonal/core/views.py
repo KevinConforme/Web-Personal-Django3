@@ -25,3 +25,6 @@ def tres_en_raya(request):
     
 def buscaminas(request):
     return render(request, "core/buscaminas.html")
+    
+def ppt(request):
+    return render(request, "core/ppt.html")
