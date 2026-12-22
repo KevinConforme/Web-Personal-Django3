@@ -274,6 +274,26 @@ footer a:hover {
     color: #38bdf8;
     font-weight: bold;
 }
+@media (min-width: 1201px) {
+    body {
+        padding-left: 324px;
+    }
+}
+@media (max-width: 1200px) {
+    body {
+        justify-content: flex-start;
+    }
+    .info {
+        position: static;
+        transform: none;
+        width: 100%;
+        max-width: 680px;
+        margin-bottom: 20px;
+    }
+    .contenedor-juego {
+        flex-wrap: wrap;
+    }
+}
 @media (max-width: 767px) {
     .info {
         position: static;
