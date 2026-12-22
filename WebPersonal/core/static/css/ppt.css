@@ -1,0 +1,189 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #0f172a;
+    color: #f8fafc;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+	user-select: none;
+}
+.contenedor {
+    width: 90%;
+    max-width: 800px;
+    padding: 30px;
+    text-align: center;
+}
+h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    color: #38bdf8;
+}
+.subtitle {
+    font-size: 16px;
+    color: #94a3b8;
+    margin-bottom: 30px;
+}
+.marcador {
+    display: grid;
+    grid-template-columns: repeat(3, 20%);
+    gap: 10px;
+    margin-bottom: 25px;
+	justify-content: center;
+}
+.ganadas,
+.empates,
+.perdidas {
+    background: #1e293b;
+    padding: 10px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+}
+.label {
+    font-size: 14px;
+    color: #94a3b8;
+    margin-bottom: 10px;
+}
+.valor {
+    font-size: 32px;
+    font-weight: bold;
+}
+.ganadas .valor {
+    color: #22c55e;
+}
+.empates .valor {
+    color: #facc15;
+}
+.perdidas .valor {
+    color: #ef4444;
+}
+.opciones {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+.opciones button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    background: #1e293b;
+    color: white;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    width: 145px;
+    padding: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.emojin {
+    font-size: 40px;
+}
+.nombre {
+    font-size: 16px;
+    font-weight: bold;
+}
+.opciones button:hover {
+    background: #334155;
+    border-color: #38bdf8;
+    transform: translateY(-5px);
+}
+.arena {
+    display: grid;
+    grid-template-columns: 20% auto 20%;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+	justify-content: center;
+}
+.pelea {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+.pelea-title {
+    font-size: 16px;
+    color: #94a3b8;
+}
+.pelea-emojin {
+    font-size: 60px;
+}
+.pelea-resultado {
+    font-size: 18px;
+    font-weight: bold;
+    color: #38bdf8;
+}
+.versus {
+    font-size: 24px;
+    font-weight: bold;
+    color: #facc15;
+}
+.reinicio {
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 15px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.reinicio:hover {
+    background: #1d4ed8;
+    transform: scale(1.05);
+}
+.reinicio:active {
+    transform: scale(0.95);
+}
+@media (max-width: 600px) {
+	h1 {
+        font-size: 28px;
+    }
+    .marcador {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+    }
+    .ganadas,
+    .empates,
+    .perdidas {
+        padding: 15px 5px;
+    }
+    .label {
+        font-size: 12px;
+    }
+    .valor {
+        font-size: 28px;
+    }
+	.arena {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    gap: 8px;
+	}
+	.pelea {
+		min-width: 0;
+		padding: 15px 5px;
+		gap: 10px;
+	}
+	.pelea-title {
+		font-size: 12px;
+	}
+	.pelea-emojin {
+		font-size: 40px;
+	}
+	.pelea-resultado {
+		font-size: 14px;
+	}
+	.versus {
+		font-size: 18px;
+	}
+}
