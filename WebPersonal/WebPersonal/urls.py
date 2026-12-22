@@ -29,6 +29,7 @@ urlpatterns = [
     path('pregunta/', core_views.pregunta, name="pregunta"),
     path('tres_en_raya/', core_views.tres_en_raya, name="tres_en_raya"),
     path('buscaminas/', core_views.buscaminas, name="buscaminas"),
+    path('ppt/', core_views.ppt, name="ppt"),
     path('admin/', admin.site.urls),
 ]
 
