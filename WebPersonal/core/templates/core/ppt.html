@@ -1,0 +1,53 @@
+{% load static %}
+<title>Piedra, Papel, Tiejera</title>
+{% block extra_css %}
+<link href="{% static 'css/ppt.css' %}" rel="stylesheet">
+{% endblock %}
+<BODY>
+<main class="contenedor">
+	<h1>Piedra, Papel o tijera</h1>
+	<p class="subtitle">Escoje entre piedra, papel o tijera para jugar contra la IA</p>
+	<section class="marcador">
+		<div class="ganadas">
+			<div class="label">Ganadas</div>
+			<div class="valor" id="ganada">0</div>
+		</div>
+		<div class="empates">
+			<div class="label">Empates</div>
+			<div class="valor" id="empate">0</div>
+		</div>
+		<div class="perdidas">
+			<div class="label">Perdidas</div>
+			<div class="valor" id="perdida">0</div>
+		</div>
+	</section>
+	<section class="opciones">
+		<button type="button" class="btn-piedra">
+			<span class="emojin">✊</span>
+			<span class="nombre">Piedra</span>
+		</button>
+		<button type="button" class="btn-papel">
+			<span class="emojin">✋</span>
+			<span class="nombre">Papel</span>
+		</button>
+		<button type="button" class="btn-tijera">
+			<span class="emojin">✌️</span>
+			<span class="nombre">tijera</span>
+		</button>
+	</section>
+	<section class="arena">
+		<div class="pelea">
+			<div class="pelea-title">Tu Escojiste</div>
+			<div class="pelea-emojin">❓</div>
+			<div class="pelea-resultado">-----</div>
+		</div>
+		<div class="versus">VS</div>
+		<div class="pelea">
+			<div class="pelea-title">La IA Escojio</div>
+			<div class="pelea-emojin">❓</div>
+			<div class="pelea-resultado">-----</div>
+		</div>
+	</section>
+	<button type="button" class="reinicio">Reiniciar Marcadores</button>
+  <footer> Si quieres volver a escoger pulsa <span id="regre"><a id="lin" href="{% url 'juego' %}">Regresar</a></span>
+  </footer><script src="{% static 'js/ppt.js' %}"></script>
